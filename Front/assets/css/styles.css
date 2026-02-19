@@ -1,0 +1,5 @@
+/* Custom styles for Boleto generator */
+body { background: #f8f9fa; }
+.card { border-radius: 0.6rem; }
+#barcodeText { word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', 'Courier New', monospace; }
+#boletoImage { max-height: 480px; }

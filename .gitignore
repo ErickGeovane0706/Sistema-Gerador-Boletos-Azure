@@ -1,0 +1,7 @@
+# Ignorar segredos e binários
+local.settings.json
+bin/
+obj/
+.vs/
+node_modules/
+*.user
